@@ -32,17 +32,27 @@ Security fixes, correctness improvements, and reliability enhancements contribut
 
 ---
 
-### Open-Source Offensive Security Tooling
+### Open-Source Security Tooling
 
-Independent tools for vulnerability research, security testing, reconnaissance, and wireless threat analysis.
+Independent projects for authorized security research, defensive analysis, scope enforcement, and personal safety.
 
-| Tool | Focus | Architecture & Capabilities |
+| Tool | Focus | What it does |
 | :--- | :--- | :--- |
-| **[racepwn](https://github.com/zwanski2019/racepwn)** | Race Conditions | HTTP/2 single-packet race-condition testing harness with last-byte synchronization |
-| **[ssrfmap](https://github.com/zwanski2019/ssrfmap)** | Blind SSRF | Out-of-band SSRF detection with Interactsh OAST correlation |
-| **[subtak](https://github.com/zwanski2019/subtak)** | Reconnaissance | Subdomain takeover verification with CNAME-chain resolution |
-| **[routez](https://github.com/zwanski2019/routez)** | API Security | API route fuzzer and reconnaissance playbook console, distributed as a single Go binary |
-| **[signal-hunter](https://github.com/zwanski2019/signal-hunter)** | Wireless Security | BLE tracking, cellular signal analysis, and Wi-Fi threat detection |
+| **[huntleash](https://github.com/zwanski2019/huntleash)** | Scope enforcement | Applies bug-bounty scope rules at agent hooks, network proxy, and MCP boundaries; records tamper-evident evidence |
+| **[patchsiblings](https://github.com/zwanski2019/patchsiblings)** | Variant analysis | Learns code patterns from security fixes and identifies similar code that deserves manual review |
+| **[forkgap](https://github.com/zwanski2019/forkgap)** | Supply-chain security | Checks release lines, forks, and vendored copies for fixes that may not have propagated |
+| **[php2shell](https://github.com/zwanski2019/php2shell)** | PHP security | Defensive PHP source analysis and a restricted, isolated behavior simulator |
+| **[racepwn](https://github.com/zwanski2019/racepwn)** | Concurrency research | HTTP/2 race-condition testing harness for controlled, authorized environments |
+| **[ssrfmap](https://github.com/zwanski2019/ssrfmap)** | SSRF research | Blind SSRF detection with out-of-band Interactsh callback correlation |
+| **[subtak](https://github.com/zwanski2019/subtak)** | Asset security | Subdomain takeover signal detection and verification |
+| **[routez](https://github.com/zwanski2019/routez)** | API security | API route discovery, scoped research playbooks, and analysis console |
+| **[signal-hunter](https://github.com/zwanski2019/signal-hunter)** | Personal safety | BLE, Wi-Fi, and cellular signal awareness with privacy-oriented guidance |
+| **[BT-Protector](https://github.com/zwanski2019/BT-Protector)** | Bluetooth defense | Bluetooth security monitoring and alerting prototype with optional Snowflake storage |
+| **[shield-os](https://github.com/zwanski2019/shield-os)** | Privacy awareness | Browser-side privacy dashboard prototype for WebRTC, fingerprinting, and network exposure awareness |
+| **[zwanski-xss-hunter-v2](https://github.com/zwanski2019/zwanski-xss-hunter-v2)** | Web security | Streamlit-based XSS and web security assessment tool for authorized testing |
+| **[xss_hunter.py](https://github.com/zwanski2019/xss_hunter.py)** | Web security | Lightweight Streamlit XSS reflection-testing prototype |
+
+Each project has its own README, license, limitations, and contribution guidance. Use security-testing tools only on systems you own or are explicitly authorized to assess.
 
 ---
 
