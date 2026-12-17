@@ -49,7 +49,6 @@ Independent projects for authorized security research, defensive analysis, scope
 | **[signal-hunter](https://github.com/zwanski2019/signal-hunter)** | Personal safety | BLE, Wi-Fi, and cellular signal awareness with privacy-oriented guidance |
 | **[BT-Protector](https://github.com/zwanski2019/BT-Protector)** | Bluetooth defense | Bluetooth security monitoring and alerting prototype with optional Snowflake storage |
 | **[shield-os](https://github.com/zwanski2019/shield-os)** | Privacy awareness | Browser-side privacy dashboard prototype for WebRTC, fingerprinting, and network exposure awareness |
-| **[bb-recon-playbook](https://github.com/zwanski2019/bb-recon-playbook)** | Research workflow | Streamlit interface for organizing authorized bug-bounty reconnaissance phases |
 | **[zwanski-xss-hunter-v2](https://github.com/zwanski2019/zwanski-xss-hunter-v2)** | Web security | Streamlit-based XSS and web security assessment tool for authorized testing |
 | **[xss_hunter.py](https://github.com/zwanski2019/xss_hunter.py)** | Web security | Lightweight Streamlit XSS reflection-testing prototype |
 
